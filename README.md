@@ -17,6 +17,7 @@ Este repositorio guarda solo la página terminada. Hecho por [felipeorma.com](ht
 - Estadios: © colaboradores de OpenStreetMap (ODbL).
 - Imagen satelital: [Sentinel-2 cloudless 2016](https://s2maps.eu) de EOX, con datos Copernicus Sentinel modificados (CC BY 4.0).
 - Relieve: Terrain Tiles de Mapzen en AWS. Fronteras: Natural Earth.
+- Contador de visitas: [Abacus](https://abacus.jasoncameron.dev).
 - Dibujo: three.js y MapLibre GL. Letras: Archivo, Chivo y Chivo Mono.
 
 Proyecto independiente, sin relación con clubes, ligas, medios ni Spotify.
