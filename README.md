@@ -2,7 +2,7 @@
 
 El wrapped de tu equipo y de cada jugador en 2026, con reel e historia para compartir. Están los 66 clubes de primera división de Chile, Argentina y Brasil; los de Brasil, en portugués.
 
-**[Abrir la página](https://felipeorma.github.io/vuelta-olimpica-2026/)**
+**[Abrir la página](https://felipeorma.com/vuelta-olimpica/)**
 
 ![El año de Colo-Colo](og/colo-colo.jpg)
 
