@@ -11,6 +11,7 @@ Este repositorio guarda solo la página terminada. Hecho por [felipeorma.com](ht
 ## Fuentes y créditos
 
 - Goles, alineaciones y minutos: ESPN. Copa de la Liga y Supercopa de Chile: Sofascore. Estaduales y copas regionales de Brasil: también CBF, federaciones de Paraná y Pará, y Sofascore.
+- Métricas de liga: ESPN, salvo el xG de Chile y del Apertura argentino, que es una estimación propia.
 - Público: informes de la Liga de Primera citados en Wikipedia, y las notas de prensa que indica `datos/publico.json`. Población: INE (Censo 2024), IBGE (Censo 2022).
 - Escudos y logos: ESPN, Wikipedia y [TheSportsDB](https://www.thesportsdb.com). Pertenecen a sus clubes y torneos, y se usan solo para identificarlos.
 - Estadios: © colaboradores de OpenStreetMap (ODbL).
